@@ -159,7 +159,7 @@
     \begin{list}{}{
         \setlength{\leftmargin}{1.5em}
     }
-    \item[]
+    \item[]\par\nopagebreak
 }{
     \end{list}
 }
@@ -173,7 +173,8 @@
     \textbf{#1} \hfill \textit{#3} \newline
     \textit{#2} \hfill \textit{#4}\unskip\par
     \nopagebreak\smallskip\nopagebreak
-    \@beginparpenalty=\@M
+    \@beginparpenalty=\@M \@itempenalty=\@M
+    \clubpenalty=\@M \widowpenalty=\@M
     \begin{list}{$\vbullet$}{
         \leftmargin=2em
     }
@@ -226,7 +227,8 @@
         \nopagebreak\textit{#3}\par
     \fi
     \nopagebreak\smallskip\nopagebreak
-    \@beginparpenalty=\@M
+    \@beginparpenalty=\@M \@itempenalty=\@M
+    \clubpenalty=\@M \widowpenalty=\@M
     \begin{list}{$\vbullet$}{
         \leftmargin=2em
     }
