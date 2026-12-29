@@ -26,7 +26,7 @@
 \RequirePackage{fontspec}
 
 % Using IBM Plex Sans
-\RequirePackage[sfdefault,light]{plex-sans}
+\RequirePackage[sfdefault]{plex-sans}
 
 % Use hyperref
 \RequirePackage[xetex]{hyperref}
@@ -51,6 +51,7 @@
 
 % Define navy-blue color for later use. Color code is taken from Canva
 \definecolor{navyblue}{RGB}{0, 83, 137}
+\definecolor{navytint}{RGB}{140, 178, 202}% navy at 45% tint, for rules
 % (adapted: links use the navy accent instead of a bright blue)
 \definecolor{links}{RGB}{0, 83, 137}
 
@@ -153,7 +154,7 @@
     \par\addvspace{0.8em}
     {\color{navyblue}\large\textbf{\textit{#1}}}\par
     \nopagebreak\vspace{0.35em}\nopagebreak
-    {\color{navyblue}\hrule}
+    {\color{navytint}\hrule}
     \nopagebreak
     \@beginparpenalty=\@M
     \begin{list}{}{
